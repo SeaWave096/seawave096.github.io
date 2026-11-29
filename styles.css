@@ -48,3 +48,9 @@ details p { margin-top: 7px; color: #45515a; }
   .thumbnail { height: 80px; }
   h3 { font-size: 1.04rem; }
 }
+
+.language-nav { display: flex; justify-content: flex-end; align-items: baseline; gap: .5rem; margin-bottom: 14px; font-size: .94rem; }
+.language-nav [aria-current="page"] { color: #20272e; font-weight: 600; text-decoration: none; }
+.language-nav span, address span { color: #66727a; }
+address span { margin-inline: .2em; }
+:lang(zh-CN) { font-family: "Source Sans 3", Arial, "PingFang SC", "Microsoft YaHei", sans-serif; }
